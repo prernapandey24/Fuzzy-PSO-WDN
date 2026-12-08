@@ -1,0 +1,29 @@
+[TITLE]
+ Example 19.4.3.1  Page 448 Analysis of WDN  P R Bhave
+[JUNCTIONS]
+;ID  Elev Demand Pattern         
+ 2    0    150     ;
+ 3    0    300     ;
+ 4    0    230     ;
+[RESERVOIRS]
+;ID Head Pattern         
+ 1  100     ;
+ [PIPES]
+;ID Node1 Node2 Length  Diameter  Roughness  MinorLoss   Status
+ 1   1     2     1200    500        120        0          Open  	;
+ 2   2     3     1100    500        120        0          Open  	;
+ 3   4     3     1500    500        120        0          Open  	;
+ 4   1     4     900     350        120        0          Open  	;
+ 5   2     4     1000    350        120        0          Open  	;
+[TIMES]
+ Duration           	0.00
+[REPORT]
+ FILE report41
+ HEAD YES
+ FLOW YES
+ HEAD PRECISION 3
+ FLOW PRECISION 3
+[OPTIONS]
+ Units              	LPS
+ Headloss           	H-W
+[END]
